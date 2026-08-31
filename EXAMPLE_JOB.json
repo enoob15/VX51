@@ -1,0 +1,27 @@
+{
+  "job_id": "example-001",
+  "job_type": "image_to_video",
+  "workflow": {
+    "workflow_id": "fast-preview-v1",
+    "workflow_mode": "headless",
+    "workflow_version": "1.0"
+  },
+  "model": {
+    "model_id": "example/model",
+    "model_source": "huggingface"
+  },
+  "inputs": {
+    "image_uri": "input.png",
+    "prompt": "Cinematic shot, subtle wind"
+  },
+  "settings": {
+    "fps": 16,
+    "num_frames": 49
+  },
+  "execution": {
+    "target_worker_type": "local"
+  },
+  "artifacts": {
+    "output_uri": "./output/"
+  }
+}
